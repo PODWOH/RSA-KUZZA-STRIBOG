@@ -1,0 +1,11 @@
+[package]
+name = "Kuza"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+rand = "0.8.5"
+hex = "0.4.3"
+block-padding = "0.3.0"
+generic-array = "0.14.7"
+clap = { version = "4.0", features = ["derive"] }
